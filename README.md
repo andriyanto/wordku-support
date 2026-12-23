@@ -8,7 +8,7 @@ own repository: fonts, proofing data, interface translations and, later, cover p
 | `fonts/` | Fonts embedded in the program (`fonts/manifest.txt`) | `CRAFT_FONTS_DIR` = this repository's root |
 | `language-data/` | Spelling word lists and hyphenation patterns | `CRAFT_I18N_DIR` = this repository's root |
 | `locales/` | Interface translations (`<locale>/wordcraft.tsv`, `common.tsv`) | `CRAFT_I18N_DIR` = this repository's root |
-| `covers/` | Cover page templates (to come) | installed with WordKu |
+| `covers/` | Cover page templates (A4) | to be installed with WordKu (the feature is not written yet) |
 
 WordKu pins one commit of this repository (`wordku-support.rev` in WordKu) and its builds check
 it out. A change here reaches WordKu only when that pin is moved, in a WordKu pull request.
